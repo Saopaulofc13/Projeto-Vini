@@ -1,0 +1,7 @@
+out/
+target/
+data/
+*.class
+*.zip
+*.docx
+~$*
